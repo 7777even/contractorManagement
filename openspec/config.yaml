@@ -1,0 +1,17 @@
+schema: spec-driven
+
+# Project context (shown to AI when creating artifacts)
+context: |
+  Tech stack: React 18 + Vite 5 + TypeScript 5 + Tailwind CSS 3 + Lucide React icons
+  Architecture: Single-page application with URL-param routing (?role=&page=), single App.tsx (~6200 lines), mock data in mockData.ts
+  Domain: Daya Bay Petrochemical Zone Contractor Management System (承包商管理系统)
+  Roles: enterprise (企业端), police (公安局), government (应急局/环保局), admin (园区管理端/能源局)
+  Four core capabilities: contractor entry approval, training library, contractor evaluation/scoring, role-based navigation
+  Rating thresholds: green >= 85, yellow 60-84, red < 60
+  Evaluation cycles: Jan 1-31 (covers Jul-Dec), Jul 1-31 (covers Jan-Jun), requires >=3 months validity
+
+# Per-artifact rules (optional)
+rules:
+  tasks:
+    - Break tasks into chunks completable in one session
+    - Each task MUST be a checkbox: - [ ] X.Y Task description
